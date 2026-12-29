@@ -59,7 +59,7 @@ Publiqué la web con GitHub Pages: cada push a main la actualiza en https://ryan
 
 <p align="center">
   <a href="https://github.com/RyanCloudOps">Perfil</a> ·
-  <a href="https://www.linkedin.com/in/gary-bryan-flores-pe%C3%B1afiel">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/gary-flores-penafiel">LinkedIn</a> ·
   <a href="https://ryancloudops.github.io/cv-gary-flores.pdf">CV</a> ·
   <a href="mailto:pflores.gary@gmail.com">Contacto</a>
   <br>
